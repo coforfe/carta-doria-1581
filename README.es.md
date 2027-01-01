@@ -8,7 +8,7 @@
 > - **Ya se descifró en su época.** La «Descifrada» está en el mismo legajo, con el número 75. Esta página no es una primera lectura.
 > - **Lo que aporta:** leímos el duplicado en cifra sin conocer esa copia, cerramos la lectura y la comparamos después. **Coinciden el 96,0 % de las palabras y el 99,2 % de las letras.** Es una comprobación de la clave con 70 renglones que no se usaron para hacerla.
 > - **La clave no es nuestra:** es la tabla de la embajada de Génova de 1577, reconstruida por **Brice Dudout** en Cyphersolver. Añadimos tres palabras y dos reglas de escritura.
-> - Aviso en Cyphersolver: AVISO_PENDIENTE.
+> - Aviso en Cyphersolver: [5936](https://github.com/dbourdeau/cyphersolver/issues/5936).
 
 **Ir a:** [Qué dice](#qué-dice-en-español-y-en-inglés) · [Contexto y personajes](#contexto-histórico-y-personajes) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [La comparación](#la-comparación-con-la-descifrada) · [Límites](#límites) · [Reproducirlo](#cómo-reproducirlo)
 

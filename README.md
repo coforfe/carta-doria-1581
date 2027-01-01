@@ -8,7 +8,7 @@
 > - **It was already deciphered in its own time.** The "Descifrada" is in the same bundle, number 75. This page is not a first reading.
 > - **What it adds:** we read the cipher duplicate without knowing of that copy, closed the reading, and compared them afterwards. **96.0 % of the words and 99.2 % of the letters agree.** It is a check of the key on 70 lines that were not used to build it.
 > - **The key is not ours:** it is the table of the Genoa embassy of 1577, rebuilt by **Brice Dudout** in Cyphersolver. We add three words and two rules of writing.
-> - Cyphersolver issue: AVISO_PENDIENTE.
+> - Cyphersolver issue: [5936](https://github.com/dbourdeau/cyphersolver/issues/5936).
 
 **Go to:** [What it says](#what-it-says-in-english-and-spanish) · [Context and people](#historical-context-and-people) · [The key and the system](#the-key-and-the-cipher-system) · [The comparison](#the-comparison-with-the-decipherment) · [Limits](#limits) · [Reproduce it](#how-to-reproduce-it)
 
