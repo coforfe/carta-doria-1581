@@ -1,0 +1,103 @@
+{
+ "renglones_de_cifra": 70,
+ "signos": 1360,
+ "signos_distintos": 316,
+ "signos_anulados": [
+  "r.³",
+  "2_³",
+  "ro_⁴",
+  "23_³"
+ ],
+ "palabras_en_cifra": 722,
+ "seguras": 714,
+ "porcentaje": 98.9,
+ "no_seguras": [
+  {
+   "renglon": "2.15",
+   "texto": "possando",
+   "hueco": "escribe «possando»; el sentido pide «passando», como en 1.07"
+  },
+  {
+   "renglon": "2.17",
+   "texto": "y",
+   "hueco": "escribe «y mismo»; el sentido pide «yo mismo»"
+  },
+  {
+   "renglon": "2.20",
+   "texto": "baudijer",
+   "hueco": "nombre propio sin identificar; el segundo signo podría ser «bu»"
+  },
+  {
+   "renglon": "3.08",
+   "texto": "flande",
+   "hueco": "escribe «Flande»; falta la s"
+  },
+  {
+   "renglon": "3.09",
+   "texto": "straburg",
+   "hueco": "escribe «Straburg»; falta una s, y delante hay un signo anulado"
+  },
+  {
+   "renglon": "3.16",
+   "texto": "calinam",
+   "hueco": "nombre propio sin identificar («Calinam»)"
+  },
+  {
+   "renglon": "3.16",
+   "texto": "pero",
+   "hueco": "escribe «pero»; el sentido pide «persona»"
+  },
+  {
+   "renglon": "3.21",
+   "texto": "lol",
+   "hueco": "escribe «lol»; el sentido pide «los»"
+  }
+ ],
+ "palabras_en_codigo": {
+  "41x": 2,
+  "6x": 5,
+  "21x": 3,
+  "62": 2,
+  "92x": 1,
+  "67": 3,
+  "46": 1,
+  "145x": 8,
+  "quol_": 1,
+  "113x": 3,
+  "qua": 2,
+  "xul": 1,
+  "qua_": 1,
+  "pam_": 1,
+  "fum": 1,
+  "87x": 1,
+  "Lo": 1,
+  "til": 2,
+  "pel": 2,
+  "51_": 1,
+  "79+": 1,
+  "yum_": 1,
+  "65+": 1,
+  "Zom": 2,
+  "89x": 1,
+  "xul_": 1
+ },
+ "valores_nuevos": {
+  "41x": 2,
+  "xul": 1,
+  "xul_": 1,
+  "51_": 1
+ },
+ "numeros_con_lazo": [
+  "8~",
+  "2~",
+  "20~",
+  "4~",
+  "4~",
+  "3~",
+  "2~",
+  "6~",
+  "2~",
+  "2~",
+  "2~"
+ ]
+}
