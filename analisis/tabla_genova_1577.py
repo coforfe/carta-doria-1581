@@ -1,7 +1,7 @@
 """Tabla de Génova de 1577 (Cp.30), la parte que usa esta carta. NO ES NUESTRA.
 Fuentes: Cyphersolver, targets/genova1580/idiaquez1577 y sus carpetas doria1577 y doria1581 (Brice Dudout), targets/genova1580/key.tsv y mendoza1581 (Andrew Aymeloglu),
 S. Tomokiyo y J. P. Devos (Cp.30), con valores de WAINUT y de coforfe (avisos 5492 y 5632).
-NUEVO en esta carta, sacado de ella misma y por eso no probado aparte: 41x qual, xul hombre, 51 año (ver resultados/valores_nuevos.md)."""
+NUEVO en esta carta, sacado de ella misma antes de ver la descifrada, que lo confirma: 41x qual, xul hombre, 51 año."""
 import re
 BASE = {"5": "d", "6": "d", "7": "c", ".7": "ch", "8": "b", "0": "b", "11": "g", "12": "h", "13": "j", "14": "j", "15": "l", "16": "m", "17": "n", "20": "p", "21": "qu", "22": "r", "23": "s", "24": "t",
         "25": "v", "27": "x", "28": "y", "29": "z", "2": "f", "30": "br", "31": "cr", "32": "dr", "33": "fr", "34": "gr", "35": "pr", "36": "tr", "37": "vr", **{c: c for c in "bcdfghlmnprstuvxyz"}, "q": "qu"}

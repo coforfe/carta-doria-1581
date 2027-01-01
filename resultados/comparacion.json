@@ -1,0 +1,125 @@
+{
+ "palabras_lectura": 722,
+ "palabras_descifrada": 729,
+ "palabras_iguales": 693,
+ "porcentaje": 96.0,
+ "parecido_letras": 0.9923,
+ "diferencias": [
+  [
+   "espinola",
+   "Spinola"
+  ],
+  [
+   "carsse",
+   "Cars"
+  ],
+  [
+   "possando",
+   "passando"
+  ],
+  [
+   "y",
+   "yo"
+  ],
+  [
+   "a",
+   "al"
+  ],
+  [
+   "bellaguarda",
+   "Belagarda"
+  ],
+  [
+   "ha",
+   "haura"
+  ],
+  [
+   "",
+   "el"
+  ],
+  [
+   "hay",
+   "aya"
+  ],
+  [
+   "uisconde",
+   "vizconde"
+  ],
+  [
+   "flande",
+   "flandes"
+  ],
+  [
+   "fianca",
+   "fianças"
+  ],
+  [
+   "straburg",
+   "Strasburg"
+  ],
+  [
+   "vitemberg",
+   "Bitemberg"
+  ],
+  [
+   "francfort",
+   "francafort"
+  ],
+  [
+   "lenguadoque",
+   "Lenguadoc"
+  ],
+  [
+   "guiena",
+   "Guiana"
+  ],
+  [
+   "perguntandole",
+   "Preguntandole"
+  ],
+  [
+   "calinam",
+   "Caliñam"
+  ],
+  [
+   "pero",
+   "persona"
+  ],
+  [
+   "entrellos",
+   "entre ellos"
+  ],
+  [
+   "entrellos",
+   "entre ellos"
+  ],
+  [
+   "lol",
+   "los"
+  ],
+  [
+   "conuinia",
+   "conuenia"
+  ],
+  [
+   "otros",
+   "otro"
+  ],
+  [
+   "oydo",
+   "oydos"
+  ],
+  [
+   "con",
+   ""
+  ],
+  [
+   "quirra",
+   "querra"
+  ],
+  [
+   "hazello conel",
+   "hazerlo con el"
+  ]
+ ]
+}

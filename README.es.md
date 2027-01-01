@@ -1,0 +1,132 @@
+# Juan Andrea Doria a Felipe II, 6 de octubre de 1581: «20 mil ducados al mes»
+
+[English](README.md) · **Español**
+
+**Parte de la serie [Cartas en clave](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
+
+> **Estado:**
+> - **Ya se descifró en su época.** La «Descifrada» está en el mismo legajo, con el número 75. Esta página no es una primera lectura.
+> - **Lo que aporta:** leímos el duplicado en cifra sin conocer esa copia, cerramos la lectura y la comparamos después. **Coinciden el 96,0 % de las palabras y el 99,2 % de las letras.** Es una comprobación de la clave con 70 renglones que no se usaron para hacerla.
+> - **La clave no es nuestra:** es la tabla de la embajada de Génova de 1577, reconstruida por **Brice Dudout** en Cyphersolver. Añadimos tres palabras y dos reglas de escritura.
+> - Aviso en Cyphersolver: AVISO_PENDIENTE.
+
+**Ir a:** [Qué dice](#qué-dice-en-español-y-en-inglés) · [Contexto y personajes](#contexto-histórico-y-personajes) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [La comparación](#la-comparación-con-la-descifrada) · [Límites](#límites) · [Reproducirlo](#cómo-reproducirlo)
+
+## Resumen
+
+*1 de enero de 2027.*
+
+Los hugonotes, los protestantes franceses, ofrecen al rey católico hacer la guerra al rey de Francia. Lo cuenta **Juan Andrea Doria**, que manda galeras a sueldo de Felipe II:
+
+- **La oferta.** El señor de Zuccarello le presenta a un francés. Si el Rey paga **20 mil ducados al mes durante tres años**, el príncipe de Condé y el de Navarra, el futuro Enrique IV, se levantarán en todo el reino.
+- **Las condiciones.** Piden que se libere a dos jefes presos en Flandes, Turena y La Noue. Ofrecen fiadores en Estrasburgo, Wittenberg y Fráncfort, y seis rehenes.
+- **La respuesta de Doria.** Dice que no cree que el Rey quiera meterse en eso, pero no cierra la puerta. Le da una cifra para escribirse y avisa: nada de dinero «a hombres tales» antes de ver obras.
+- **Noticias de Marsella,** donde un enviado suyo ha hablado con un confidente del gobernador de Provenza.
+
+La carta está en el Archivo General de Simancas y se ve en PARES: la [descifrada](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644391) es EST,LEG,1415,75; el original en cifra, la 76, en la misma ficha; y el [duplicado en cifra](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3644398), que es el que hemos leído, la 77.
+
+«Cifra», «clave» y «descifrar» se refieren aquí solo a este texto del siglo XVI.
+
+## Qué dice, en español y en inglés
+
+Todo va en cifra menos el saludo, la despedida y la firma. Ortografía y puntuación regularizadas; entre corchetes, lo corregido con la descifrada. El texto tal como sale de la tabla está en [`resultados/renglones.txt`](resultados/renglones.txt).
+
+| Español | Inglés |
+|:---|:---|
+| El hombre que envié a Marsella volvió; y habiendo hablado a Antonio María Espinola, el cual profesa ahora de ser muy privado del Gran Prior de Francia, le negó de haber tratado con don Juan de Idiáquez de aquella plática de Mos de Cars, pero de manera que conoció que lo hacía porque no se fiaba de él; y así anduvo siempre muy cerrado, y todavía le dijo que, en pasando yo por Marsella con la Majestad de la Emperatriz, saldría a hablarme, aunque no sabía cómo lo podría hacer a solas. | The man I sent to Marseille has come back. He spoke with Antonio Maria Spinola, who now professes to be very close to the Grand Prior of France, and who denied having dealt with Don Juan de Idiáquez about that business of Monsieur de Cars, but in such a way that my man saw he did so because he did not trust him. So he was very guarded throughout, and yet he told him that, when I pass by Marseille with Her Majesty the Empress, he would come out to speak with me, though he did not know how he could do it alone. |
+| Añadió que allí se tenía por rota la guerra con V. Majestad por los prósperos sucesos del duque de Alençon en Flandes, y que el de Umena se iba entreteniendo en el Delfinado con el ejército porque tienen miedo que las galeras de V. Majestad no hagan algún daño en la Provenza; y que el Rey de Francia había ordenado al Gran Prior que hiciese fortificar a Tolón, pero que no sabía lo que se podría hacer, pues no tenían un real. | He added that there they took war with Your Majesty as begun, because of the Duke of Alençon's successes in Flanders; that the Duke of Mayenne was lingering in the Dauphiné with the army, because they fear that Your Majesty's galleys may do some harm in Provence; and that the King of France had ordered the Grand Prior to have Toulon fortified, but he did not know what could be done, since they had not a penny. |
+| También me refiere el dicho hombre que, mientras estuvo en Marsella, hubo una gran pendencia entre algunos carsistas y los del lugar, en la cual murió un carsista y quedaron heridos 8 y 2 presos; y que poco faltó que no matasen a Mos de la Mota, diciendo que era una de las cabezas de los dichos carsistas. Y en suma dice que, por lo que ha entendido y visto, aunque en apariencia parece que todos están unidos y que el Gran Prior hace muy grande amistad a Mos de Cars, todavía cree que el dicho Mos de Cars revolvería muy fácilmente si tuviese algún socorro de dinero, pues no se puede asegurar de la voluntad de sus enemigos, que son muchos. | The same man also tells me that, while he was in Marseille, there was a great brawl between some Carcistes and the people of the place, in which one Carciste died, 8 were wounded and 2 arrested; and that they came close to killing Monsieur de la Mota, saying that he was one of the heads of those Carcistes. In short he says that, from what he has understood and seen, although all seem to be united and the Grand Prior shows great friendship to Monsieur de Cars, he still thinks that Cars would very easily rise if he had some help in money, since he cannot be sure of the will of his enemies, who are many. |
+| Y esto es lo poco que ha podido sacar el dicho hombre. En [pasando] por Marsella, si el tiempo diere lugar, procuraré de hablar [yo] mismo [al] dicho Antonio María, y ver y saber lo que dice; y de lo que sucediere daré cuenta a V. Majestad. | And this is the little that the man has been able to find out. When I pass by Marseille, if the weather allows, I will try to speak to Antonio Maria myself, and see and learn what he says; and I will report to Your Majesty what happens. |
+| También vino Scipión del Carreto, señor de Zucarelo, y con él Mos de Baudijer, el cual bien se conoce que ha servido a Bellagarda y ha sido camarada de Mos de Anselmo, y que esta no es la primera vez que ha tratado semejantes pláticas. Entró a hablarme y a pedirme muchas cosas, pero en fin vino a resumirse en que, mandando V. Majestad pagar 20 mil ducados al mes, y de 4 en 4 meses adelantados, el príncipe de Condé y el de Navarra, con bando y séquito de los hugonotes, moverían guerra al Rey de Francia en todas las partes de su reino; pero querrían ser seguros de que no les ha de faltar este socorro por 3 años. | Scipione del Carretto, lord of Zuccarello, also came, and with him Monsieur de Baudijer, who plainly has served Bellegarde and has been a comrade of Monsieur de Anselme, and for whom this is not the first time in dealings of this kind. He began to talk to me and to ask me for many things, but in the end it came down to this: if Your Majesty ordered 20 thousand ducats a month to be paid, 4 months at a time and in advance, the Prince of Condé and the Prince of Navarre, with the party and following of the Huguenots, would make war on the King of France in every part of his kingdom; but they would want to be sure that this help would not fail them for 3 years. |
+| Y piden que se libre al vizconde de Turena y al de la Nua, que están presos en [Flandes]; y ellos darían fianza de dos mercaderes en [Strasburg], 2 en Vitemberg y dos en Francfort, así por el dinero que se les fuese pagando como por el cumplimiento de lo que prometiesen. También dice que darían 6 ostajes principales: 2 del Delfinado, 2 de Lenguadoque y 2 de Guiena, los cuales se podrían mandar tomar en Milán, so color que se tiene sospecha de ellos. | And they ask for the release of the Viscount of Turenne and of La Noue, who are prisoners in Flanders. They would give as surety two merchants in Strasbourg, 2 in Wittenberg and two in Frankfurt, both for the money paid to them and for the fulfilment of what they promised. He also says that they would give 6 leading hostages: 2 from the Dauphiné, 2 from Languedoc and 2 from Guyenne, who could be seized in Milan under colour of being suspected. |
+| Y preguntándole yo cómo sabía todo esto, díjome que Mos de [Caliñam], que es [persona] de mucho crédito entre ellos, lo había tratado con él. Respondile que no creía que V. Majestad, continuando hasta ahora tan buena paz con el Rey de Francia, se resolvería de meterse en esto; y que, aunque se rompiese la guerra entre ellos, no se resolvería tampoco de ayudar y de coligarse con [los] de la nueva religión, pareciéndome que no convenía que este hombre ni otros pudiesen presumir que había dado oído a semejantes pláticas con orden o sabiduría de V. Majestad. | When I asked him how he knew all this, he told me that Monsieur de Caliñam, a person of great credit among them, had discussed it with him. I answered that I did not think that Your Majesty, who has so far kept such good peace with the King of France, would decide to enter into this; and that, even if war broke out between them, neither would you decide to help and ally yourself with those of the new religion; for it seemed to me that neither this man nor others should be able to presume that I had listened to such talk by order, or with the knowledge, of Your Majesty. |
+| Y por no desasir la plática, despedile con decir que avisaría a V. Majestad de la voluntad con que él buscaba ocasiones para emplearse en su real servicio, y que no se parta de su casa hasta que yo le escriba. Pidiome una cifra; dísela. Creo tomara de mejor gana dineros. No me pareció dárselos, porque no creo que conviene dar a hombres tales nada antes de ver obras; las cuales, si V. Majestad querrá que se procuren, no deberá de faltar forma para hacerlo con el secreto que tal plática requiere. | And so as not to let the matter drop, I sent him off saying that I would inform Your Majesty of the good will with which he sought occasions to be of use in your royal service, and that he should not leave his house until I write to him. He asked me for a cipher; I gave it to him. I think he would rather have had money. I did not think fit to give him any, for I do not believe it right to give such men anything before seeing deeds; and if Your Majesty should want these pursued, there should be no lack of a way to do it with the secrecy that such a matter requires. |
+| Guarde Nuestro Señor la S. C. R. persona de V. Majestad como sus criados y vasallos deseamos. De Génova, a 6 de octubre 1581. Muy humilde y muy obligado servidor y vasallo que sus manos besa, Juan Andrea Doria. | May Our Lord keep the Sacred, Catholic, Royal person of Your Majesty, as we your servants and vassals desire. From Genoa, 6 October 1581. Your very humble and very obliged servant and vassal, who kisses your hands, Juan Andrea Doria. |
+
+## Contexto histórico y personajes
+
+**Octubre de 1581.** Doria va a llevar en sus galeras a la emperatriz María, hermana del Rey, que vuelve a España. Francia y España están en paz, pero el duque de Alençon, hermano del rey de Francia, pelea en Flandes contra Felipe II.
+
+**La oferta cuadra con lo que se sabe:**
+
+- El vizconde de **Turena** cayó preso cerca de Cambrai en 1581 y [no quedó libre hasta 1584](https://en.wikipedia.org/wiki/Henri_de_La_Tour_d'Auvergne,_Duke_of_Bouillon). «El de la Nua» es **François de La Noue**, [preso desde mayo de 1580](https://en.wikipedia.org/wiki/Ingelmunster) (identificación nuestra).
+- Dos meses antes, otro agente del Rey proponía pagar 60 000 escudos al jefe hugonote del Delfinado. Está en nuestra [carta de Sfondrato, de agosto de 1581](https://github.com/coforfe/carta-sfondrato-1581).
+- **«Mos de Caliñam»** es probablemente Soffrey de Calignon, que negociaba en nombre de ese jefe, Lesdiguières: hay [instrucciones suyas del 26 de julio de 1581](https://archives.bge-geneve.ch/ark:/17786/vtac462baee21b2c70c) (inferido).
+
+**Los «carsistas»** son los [carcistes](https://fr.wikipedia.org/wiki/Carcistes), el partido católico del conde de Carcès, aquí «Mos de Cars». El **Gran Prior** es [Enrique de Angulema](https://en.wikipedia.org/wiki/Henri_d'Angoul%C3%AAme), gobernador de Provenza.
+
+**Otros nombres:** *el de Umena*, el duque de Mayenne; *Scipión del Carreto*, marqués de [Zuccarello](https://it.wikipedia.org/wiki/Marchesato_di_Zuccarello); *Bellagarda*, el mariscal de Bellegarde (inferido). De *Baudijer* y de *Mos de la Mota* no sabemos más: **NO VERIFICADO**.
+
+**No sabemos qué contestó el Rey.** No lo hemos buscado.
+
+## La clave y el sistema de cifrado
+
+Cada signo es una sílaba. El **número** da la consonante; la **marca** que lleva detrás, la vocal; y el **rasgo** de encima, la consonante que cierra la sílaba. Ejemplo: `7o^` `24i` `nu` `10^` `6o` = *con-ti-nu-an-do*.
+
+| Número | 2 | 6 | 7 | .7 | 8 | 11 | 12 | 13, 14 | 15 | 16 | 17 | 20 | 21 | 22 | 23 | 24 | 25 | 28 | 29 |
+|:---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Vale | f | d | c | ch | b | g | h | i, j | l | m | n | p | qu | r | s | t | v | y | z |
+
+| Número | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 9, 10 | 3, 4 | 18, 19 |
+|:---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Vale | br | cr | dr | fr | gr | pr | tr | vr | a | e | o |
+
+| Detrás | cruz `+` | punto `.` | lazo `i` | gancho `o` | palito `u` |
+|:---|:-:|:-:|:-:|:-:|:-:|
+| Vale | a | e | i | o | u |
+
+| Encima o debajo | `^` | raya `_` | tilde `v` | ´ `'` | ` `` ` `` ` | dos puntos `:` | raya debajo `=` |
+|:---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Vale | n | s | r | l | m | letra doble; con n, ñ | la r pasa a l |
+
+- **Letras sueltas:** valen por sí mismas, con las mismas marcas.
+- **Palabras en código** (`x` = una cruz encima): `46` allí, `62` así, `65+` avisa, `67` aunque, `79+` buena, `6x` pero, `21x` porque, `87x` señor, `89x` servicio, `92x` siempre, `113x` también, `145x` V. Majestad, `Lo` cosa, `Zom` para, `qua` dicho, `quol` galera, `pel` Francia, `til` guerra, `fum` lugar, `pam` mucho, `yum` otro.
+- **Lo nuevo, confirmado por la descifrada:**
+  - tres palabras: `41x` **cual**, `xul` **hombre** y `51` **año**;
+  - **un lazo ∞ encima** dice que el número es un número de verdad: 20 mil ducados, 6 ostajes;
+  - **un 3 o un 4 pequeño encima anula el signo**, como el 2 que ya vimos en la [carta de 1578](https://github.com/coforfe/carta-doria-1578). Son cuatro casos y están también en el original.
+- **De dónde sale lo demás:** de las carpetas [`idiaquez1577`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580/idiaquez1577), `doria1577` y `doria1581` de Brice Dudout y de [`genova1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580), de Andrew Aymeloglu, con valores de WAINUT y de coforfe. El sistema es el que Devos y Tomokiyo llaman Cp.30.
+
+La tabla que usa el programa está en [`analisis/tabla_genova_1577.py`](analisis/tabla_genova_1577.py).
+
+## La comparación con la descifrada
+
+La lectura quedó cerrada en el [primer commit](https://github.com/coforfe/carta-doria-1581/commits/main) antes de abrir la pieza 75.
+
+| | Número |
+|:---|:---:|
+| Renglones en cifra | 70 |
+| Signos | 1 360 |
+| Palabras en cifra | 722 |
+| Dadas por seguras antes de comparar | 714 (98,9 %) |
+| Iguales a la descifrada, sin contar grafías | 693 (96,0 %) |
+| Letras iguales | 99,2 % |
+
+Hay 29 diferencias, todas en [`resultados/comparacion.json`](resultados/comparacion.json):
+
+- **Seis son descuidos de la cifra**, que ya habíamos marcado: *possando*, *y mismo*, *Flande*, *Straburg*, *lol* y «pero» donde la descifrada pone «persona». En el original hemos visto los mismos *possando*, *y mismo*, *lol* y «pero».
+- **Una es nuestra:** no vimos los dos puntos de la *ñ* de *Caliñam*.
+- **Una es del duplicado:** escribe «a dicho»; el original, «al dicho».
+- **El resto son grafías o retoques de quien descifró:** *Belagarda*, *Bitemberg*, *Lenguadoc*, *haura tratado*, *oydos*, o un «con» que se salta.
+
+**Control.** La tabla da una nota de −2,09 con las secuencias de cuatro letras del *Quijote*. La mejor de 1.000 tablas barajadas da −3,46 (semilla 20280102).
+
+## Límites
+
+- **La lectura no fue ciega a la tabla:** quien copió los signos la conocía. Sí lo fue a la descifrada.
+- **Una sola copia de los signos,** hecha por un modelo de IA (Claude). Del original, la 76, solo hemos mirado algunos pasajes.
+- **Puede estar ya impresa** en Vargas-Hidalgo, [*Guerra y diplomacia en el Mediterráneo*](https://catalog.princeton.edu/catalog/9941137233506421) (2002). No lo hemos consultado: **NO VERIFICADO**.
+- **Ninguna persona experta** ha revisado la página.
+
+## Cómo reproducirlo
+
+1. Cómo se copian los signos: [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md). Las copias: [`transcripcion/`](transcripcion/).
+2. Lectura: `python3 -I analisis/leer_carta.py .`
+3. Comparación: `python3 -I analisis/comparar.py .`
+4. Control: `python3 -I analisis/control_barajado.py . RUTA_QUIJOTE.txt`, con el [número 2000 del Proyecto Gutenberg](https://www.gutenberg.org/ebooks/2000).
+
+## Créditos
+
+- Documento: España. Ministerio de Cultura. Archivo General de Simancas, EST,LEG,1415,75-77. Aquí no se reproduce ninguna imagen.
+- Clave: Brice Dudout, Andrew Aymeloglu y WAINUT, en [Cyphersolver](https://github.com/dbourdeau/cyphersolver); ficha [745](https://cyphersolver.com/solve/745.html).
+- Texto, CC BY 4.0; programas, MIT.
