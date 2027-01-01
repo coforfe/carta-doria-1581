@@ -82,7 +82,7 @@ Each sign is a syllable. The **number** gives the consonant; the **mark** behind
 - **Single letters** stand for themselves, with the same marks.
 - **Words in code** (`x` = a cross above): `46` allí, `62` así, `65+` avisa, `67` aunque, `79+` buena, `6x` pero, `21x` porque, `87x` señor, `89x` servicio, `92x` siempre, `113x` también, `145x` V. Majestad, `Lo` cosa, `Zom` para, `qua` dicho, `quol` galera, `pel` Francia, `til` guerra, `fum` lugar, `pam` mucho, `yum` otro.
 - **New here, confirmed by the decipherment:**
-  - three words: `41x` **cual** (which), `xul` **hombre** (man) and `51` **año** (year);
+  - one word: `51` **año** (year). Two others that we gave as new had already been published (corrected on 1 January 2027): `xul` **hombre** (man), by Andrew Aymeloglu and Brice Dudout; `41x` **cual** (which), by Brice Dudout and in the folder `farnese1580`;
   - **a loop ∞ above** says that the number is a real number: 20 thousand ducats, 6 hostages;
   - **a small 3 or 4 above cancels the sign**, like the 2 we had seen in the [letter of 1578](https://github.com/coforfe/carta-doria-1578). There are four cases, and they are in the original too.
 - **Where the rest comes from:** the folders [`idiaquez1577`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580/idiaquez1577), `doria1577` and `doria1581` by Brice Dudout and [`genova1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580) by Andrew Aymeloglu, with values by WAINUT and coforfe. The system is the one Devos and Tomokiyo call Cp.30.
@@ -99,6 +99,7 @@ The reading was closed in the [first commit](https://github.com/coforfe/carta-do
 | Signs | 1,360 |
 | Words in cipher | 722 |
 | Marked as sure before comparing | 714 (98.9 %) |
+| Sure in Cyphersolver's stricter count | 712 (98.6 %) |
 | Same as the decipherment, spelling aside | 693 (96.0 %) |
 | Same letters | 99.2 % |
 

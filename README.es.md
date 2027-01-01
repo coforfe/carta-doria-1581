@@ -82,7 +82,7 @@ Cada signo es una sílaba. El **número** da la consonante; la **marca** que lle
 - **Letras sueltas:** valen por sí mismas, con las mismas marcas.
 - **Palabras en código** (`x` = una cruz encima): `46` allí, `62` así, `65+` avisa, `67` aunque, `79+` buena, `6x` pero, `21x` porque, `87x` señor, `89x` servicio, `92x` siempre, `113x` también, `145x` V. Majestad, `Lo` cosa, `Zom` para, `qua` dicho, `quol` galera, `pel` Francia, `til` guerra, `fum` lugar, `pam` mucho, `yum` otro.
 - **Lo nuevo, confirmado por la descifrada:**
-  - tres palabras: `41x` **cual**, `xul` **hombre** y `51` **año**;
+  - una palabra: `51` **año**. Otras dos que dábamos por nuevas ya estaban publicadas (corregido el 1-1-2027): `xul` **hombre**, por Andrew Aymeloglu y Brice Dudout; `41x` **cual**, por Brice Dudout y en la carpeta `farnese1580`;
   - **un lazo ∞ encima** dice que el número es un número de verdad: 20 mil ducados, 6 ostajes;
   - **un 3 o un 4 pequeño encima anula el signo**, como el 2 que ya vimos en la [carta de 1578](https://github.com/coforfe/carta-doria-1578). Son cuatro casos y están también en el original.
 - **De dónde sale lo demás:** de las carpetas [`idiaquez1577`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580/idiaquez1577), `doria1577` y `doria1581` de Brice Dudout y de [`genova1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580), de Andrew Aymeloglu, con valores de WAINUT y de coforfe. El sistema es el que Devos y Tomokiyo llaman Cp.30.
@@ -99,6 +99,7 @@ La lectura quedó cerrada en el [primer commit](https://github.com/coforfe/carta
 | Signos | 1 360 |
 | Palabras en cifra | 722 |
 | Dadas por seguras antes de comparar | 714 (98,9 %) |
+| Seguras en el recuento más estricto de Cyphersolver | 712 (98,6 %) |
 | Iguales a la descifrada, sin contar grafías | 693 (96,0 %) |
 | Letras iguales | 99,2 % |
 
